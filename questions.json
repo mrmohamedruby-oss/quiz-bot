@@ -1,0 +1,2120 @@
+{
+ "exercises": [
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "Many students go to school _____ foot.",
+   "options": {
+    "a": "on",
+    "b": "with",
+    "c": "in",
+    "d": "by"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "I prefer travelling _____ car.",
+   "options": {
+    "a": "on",
+    "b": "by",
+    "c": "in",
+    "d": "for"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "My mother goes to work _____ a taxi.",
+   "options": {
+    "a": "with",
+    "b": "on",
+    "c": "in",
+    "d": "by"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "I feel seasick when I am _____ a ship at sea.",
+   "options": {
+    "a": "at",
+    "b": "in",
+    "c": "by",
+    "d": "on"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "Travelling _____ planes is very comfortable.",
+   "options": {
+    "a": "on",
+    "b": "by",
+    "c": "with",
+    "d": "in"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "PB",
+   "q": "Farmers go to their fields _____ donkeys.",
+   "options": {
+    "a": "in",
+    "b": "with",
+    "c": "on",
+    "d": "by"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 2,
+   "src": "PB",
+   "q": "There have been _____ changes in the educational system.",
+   "options": {
+    "a": "less",
+    "b": "many",
+    "c": "few",
+    "d": "no"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 2,
+   "src": "PB",
+   "q": "Some parents believe that the pupils today have _____",
+   "options": {
+    "a": "more homework and more free time",
+    "b": "less homework and less free time",
+    "c": "more homework and less free time",
+    "d": "no homework and no free time"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 2,
+   "src": "PB",
+   "q": "Parents spend many hours helping their _____ with their homework.",
+   "options": {
+    "a": "children",
+    "b": "neighbor",
+    "c": "students",
+    "d": "teachers"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 3,
+   "src": "PB",
+   "q": "Mobile phones became _____",
+   "options": {
+    "a": "smaller",
+    "b": "larger",
+    "c": "longer",
+    "d": "bigger"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 4,
+   "src": "PB",
+   "q": "AI stands for _____",
+   "options": {
+    "a": "Artificial Intelligence",
+    "b": "Advanced Internet",
+    "c": "Automated Information",
+    "d": "Artificial Interaction"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 4,
+   "src": "PB",
+   "q": "AI is used in _____",
+   "options": {
+    "a": "education",
+    "b": "economy",
+    "c": "business",
+    "d": "all of the above"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 4,
+   "src": "PB",
+   "q": "AI becomes popular in education because it _____",
+   "options": {
+    "a": "makes learning slower",
+    "b": "helps improve learning experiences",
+    "c": "is easy for everyone to program",
+    "d": "reduces the need for technology"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 4,
+   "src": "PB",
+   "q": "A tool of AI in education is _____",
+   "options": {
+    "a": "a regular notebook",
+    "b": "a Chat-GPT",
+    "c": "a chalkboard",
+    "d": "a library book"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "SB",
+   "q": "Ehab is excited about _____.",
+   "options": {
+    "a": "going on an Umrah journey",
+    "b": "going to Cairo",
+    "c": "meeting new people",
+    "d": "taking a long drive"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "SB",
+   "q": "How did Ehab’s parents travel on their pilgrimage trip?",
+   "options": {
+    "a": "by plane",
+    "b": "by bus",
+    "c": "by ship",
+    "d": "by car"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "SB",
+   "q": "How is Ehab going to travel to Jeddah?",
+   "options": {
+    "a": "by plane",
+    "b": "by bus",
+    "c": "by ship",
+    "d": "by car"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 1,
+   "src": "SB",
+   "q": "When is Ehab going to say the ‘Travelling Du’aa’?",
+   "options": {
+    "a": "now",
+    "b": "before the plane leaves",
+    "c": "when he arrives in Jeddah",
+    "d": "at the airport"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 1,
+   "src": "SB",
+   "q": "The class will write the messages to _____.",
+   "options": {
+    "a": "their parents",
+    "b": "their neighbors",
+    "c": "themselves",
+    "d": "strangers"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 1,
+   "src": "SB",
+   "q": "The teacher will bury the messages in the _____.",
+   "options": {
+    "a": "closet",
+    "b": "cupboard",
+    "c": "corridor",
+    "d": "playground"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 1,
+   "src": "SB",
+   "q": "The students will write _____in the messages.",
+   "options": {
+    "a": "the skills only",
+    "b": "the job only",
+    "c": "the job and the skills",
+    "d": "their favorites"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 1,
+   "src": "SB",
+   "q": "To get the job you wish in the future, you need _____.",
+   "options": {
+    "a": "some work",
+    "b": "to be photogenic",
+    "c": "many skills",
+    "d": "a lot of time"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 2,
+   "src": "SB",
+   "q": "Who has won the World Squash Championship the most times?",
+   "options": {
+    "a": "Hana Goda",
+    "b": "Nour EL Sherbini",
+    "c": "Farida Osman",
+    "d": "Feryal Abdelaziz"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 2,
+   "src": "SB",
+   "q": "What sport does Hana Goda excel in?",
+   "options": {
+    "a": "table Tennis",
+    "b": "squash",
+    "c": "karate",
+    "d": "swimming"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 2,
+   "src": "SB",
+   "q": "Who was the first Egyptian woman to win a gold medal at the Olympics?",
+   "options": {
+    "a": "Nour  El Sherbini",
+    "b": "Hana Goda",
+    "c": "Feryal Abdelaziz",
+    "d": "Farida Osman"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 2,
+   "src": "SB",
+   "q": "What is special about Farida Osman?",
+   "options": {
+    "a": "She has won the World Squash Championship.",
+    "b": "She is a popular table tennis player.",
+    "c": "She has achieved number one rank in karate.",
+    "d": "She has broken a world record in swimming"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Aly is a _____ in a big company.",
+   "options": {
+    "a": "guitar",
+    "b": "guest",
+    "c": "guard",
+    "d": "surprise"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "There are a lot of _____ at my birthday party.",
+   "options": {
+    "a": "guests",
+    "b": "guitars",
+    "c": "guess",
+    "d": "figures"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Nadia is good at playing the _____.",
+   "options": {
+    "a": "guard",
+    "b": "guitar",
+    "c": "guest",
+    "d": "surprise"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I need to _____ out what went wrong.",
+   "options": {
+    "a": "apologize",
+    "b": "figure",
+    "c": "dial",
+    "d": "book"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "It was a _____ to see my uncle at the hotel.",
+   "options": {
+    "a": "guard",
+    "b": "disguise",
+    "c": "surprise",
+    "d": "figure"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "There are twenty-_____ students in my classroom.",
+   "options": {
+    "a": "to",
+    "b": "tow",
+    "c": "too",
+    "d": "two"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The winner at the _____ competition was my cousin.",
+   "options": {
+    "a": "wrestles",
+    "b": "wrestling",
+    "c": "wrestle",
+    "d": "wrestled"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "What is the _____ for this question?",
+   "options": {
+    "a": "writer",
+    "b": "guest",
+    "c": "pioneer",
+    "d": "answer"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Have you _____ your homework, Wael?",
+   "options": {
+    "a": "writing",
+    "b": "wrote",
+    "c": "written",
+    "d": "write"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "What you did was completely _____!",
+   "options": {
+    "a": "wrong",
+    "b": "wronging",
+    "c": "wrongly",
+    "d": "wrote"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Aly and I have done all the shopping by _____.",
+   "options": {
+    "a": "himself",
+    "b": "myself",
+    "c": "ourselves",
+    "d": "yourself"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I've cleaned my room _____.",
+   "options": {
+    "a": "himself",
+    "b": "myself",
+    "c": "themselves",
+    "d": "ourselves"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The boys have gone to school by _____.",
+   "options": {
+    "a": "ourselves",
+    "b": "themselves",
+    "c": "yourself",
+    "d": "herself"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Have you done all the homework by _____?",
+   "options": {
+    "a": "herself",
+    "b": "ourselves",
+    "c": "yourself",
+    "d": "himself"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The girl cleaned the house by _____.",
+   "options": {
+    "a": "yourself",
+    "b": "herself",
+    "c": "myself",
+    "d": "themselves"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Nader sometimes does the laundry by _____.",
+   "options": {
+    "a": "yourself",
+    "b": "ourselves",
+    "c": "herself",
+    "d": "himself"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Mona has done her homework _____.",
+   "options": {
+    "a": "himself",
+    "b": "myself",
+    "c": "herself",
+    "d": "yourself"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Pupils should do their homework _____.",
+   "options": {
+    "a": "herself",
+    "b": "themselves",
+    "c": "myself",
+    "d": "ourselves"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He has painted three pictures by _____.",
+   "options": {
+    "a": "himself",
+    "b": "herself",
+    "c": "yourself",
+    "d": "myself"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I never go to school _____ foot.",
+   "options": {
+    "a": "with",
+    "b": "in",
+    "c": "by",
+    "d": "on"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "My school is on the other side of the river, so I go _____ ferry.",
+   "options": {
+    "a": "in",
+    "b": "with",
+    "c": "by",
+    "d": "on"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "We must help old people when they want to go _____ a bus.",
+   "options": {
+    "a": "with",
+    "b": "to",
+    "c": "on",
+    "d": "at"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "We prefer to go to Alexandria _____ train.",
+   "options": {
+    "a": "with",
+    "b": "by",
+    "c": "at",
+    "d": "in"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Uncle Khaled works as a _____ for a rich man.",
+   "options": {
+    "a": "guitar",
+    "b": "guest",
+    "c": "surprise",
+    "d": "guard"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "After the big party, the _____ left.",
+   "options": {
+    "a": "surprises",
+    "b": "guests",
+    "c": "guitars",
+    "d": "disguises"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Uncle Khaled couldn't _____ who was playing the guitar.",
+   "options": {
+    "a": "guess",
+    "b": "surprise",
+    "c": "guard",
+    "d": "guests"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The rich man was in _____ (he wore a mask).",
+   "options": {
+    "a": "guess",
+    "b": "guard",
+    "c": "guitar",
+    "d": "disguise"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Uncle Khaled heard someone playing the _____.",
+   "options": {
+    "a": "disguise",
+    "b": "guitar",
+    "c": "guess",
+    "d": "guard"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I _____ a terrible headache since yesterday.",
+   "options": {
+    "a": "am having",
+    "b": "had",
+    "c": "has had",
+    "d": "'ve had"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The boys _____ football for hours.",
+   "options": {
+    "a": "have played",
+    "b": "has played",
+    "c": "is played",
+    "d": "have play"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "She _____ her finger, so she is crying loudly.",
+   "options": {
+    "a": "'s cut",
+    "b": "'re cut",
+    "c": "'s cuts",
+    "d": "'ve cut"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The boy _____ (drop) the glasses on the floor.",
+   "options": {
+    "a": "has drop",
+    "b": "has dropped",
+    "c": "have drop",
+    "d": "have dropped"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "You _____ (do) your homework correctly.",
+   "options": {
+    "a": "have did",
+    "b": "have done",
+    "c": "has did",
+    "d": "has done"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "We _____ (score) two goals so far.",
+   "options": {
+    "a": "has score",
+    "b": "have scored",
+    "c": "have score",
+    "d": "has scored"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Mom _____ (buy) everything for the party.",
+   "options": {
+    "a": "have buyed",
+    "b": "has bought",
+    "c": "has buyed",
+    "d": "have bought"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 1,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The cat _____ (drink) the milk.",
+   "options": {
+    "a": "has drinked",
+    "b": "has drunk",
+    "c": "have drunk",
+    "d": "has drank"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Nadia believes that programming is _____.",
+   "options": {
+    "a": "help",
+    "b": "helps",
+    "c": "helpful",
+    "d": "helping"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "My sister likes colourful _____.",
+   "options": {
+    "a": "scarfes",
+    "b": "scarfs",
+    "c": "scarvess",
+    "d": "scarves"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Mom bought two new _____ from the store yesterday. (knife)",
+   "options": {
+    "a": "knives",
+    "b": "knive",
+    "c": "knifs",
+    "d": "knifes"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "My little sister broke all the _____ that were on the table. (dish)",
+   "options": {
+    "a": "dishes",
+    "b": "dishees",
+    "c": "dishs",
+    "d": "dishies"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I went to the port with dad and saw lots of _____. (lorry)",
+   "options": {
+    "a": "lorrys",
+    "b": "lorries",
+    "c": "lorrees",
+    "d": "lorryes"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I always share all my _____ with my sisters. (toy)",
+   "options": {
+    "a": "toies",
+    "b": "toyes",
+    "c": "toyies",
+    "d": "toys"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I bought three colorful _____. (dress)",
+   "options": {
+    "a": "dresss",
+    "b": "dresses",
+    "c": "dressies",
+    "d": "dressis"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I think every home will have _____ in the future. (robot)",
+   "options": {
+    "a": "robotes",
+    "b": "robot's",
+    "c": "robots",
+    "d": "robotts"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Scientists build _____ to explore the mystery of space.",
+   "options": {
+    "a": "axes",
+    "b": "planets",
+    "c": "scarves",
+    "d": "spaceships"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "A spaceship can travel through the _____ to study stars and planets.",
+   "options": {
+    "a": "port",
+    "b": "space",
+    "c": "scene",
+    "d": "ladder"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Scientists want to understand how planets _____ on their axes.",
+   "options": {
+    "a": "spins",
+    "b": "spinning",
+    "c": "spinned",
+    "d": "spin"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Be careful when you _____ the stairs.",
+   "options": {
+    "a": "disguise",
+    "b": "descend",
+    "c": "fascinate",
+    "d": "apologize"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I _____ ten years old next month.",
+   "options": {
+    "a": "will been",
+    "b": "am",
+    "c": "will is",
+    "d": "will be"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "This actor won't act well in the _____.",
+   "options": {
+    "a": "scarf",
+    "b": "scene",
+    "c": "scissors",
+    "d": "spaceship"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "It's not a good _____. It needs a lot of changes.",
+   "options": {
+    "a": "scarf",
+    "b": "scissors",
+    "c": "knife",
+    "d": "scenario"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Children should not use the _____. They're dangerous.",
+   "options": {
+    "a": "scissors",
+    "b": "scarf",
+    "c": "scene",
+    "d": "scenario"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "She was _____ by people's clothes in the festival.",
+   "options": {
+    "a": "fascinating",
+    "b": "fascinate",
+    "c": "fascination",
+    "d": "fascinated"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "There _____ some milk in the glass.",
+   "options": {
+    "a": "am",
+    "b": "are",
+    "c": "is",
+    "d": "were"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The boy and girl _____ playing together.",
+   "options": {
+    "a": "is",
+    "b": "be",
+    "c": "are",
+    "d": "am"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Ahmed and his sisters _____ a problem with maths.",
+   "options": {
+    "a": "having",
+    "b": "is",
+    "c": "has",
+    "d": "have"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 2,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Failure _____ the end, but a sign to try again.",
+   "options": {
+    "a": "aren't",
+    "b": "don't",
+    "c": "am not",
+    "d": "isn't"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Farouk El-Baz is an _____ space scientist.",
+   "options": {
+    "a": "Egyptology",
+    "b": "Egyptian",
+    "c": "Egypt",
+    "d": "Egyptians"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Farouk El-Baz was _____ for studying geology.",
+   "options": {
+    "a": "famously",
+    "b": "fame",
+    "c": "famous",
+    "d": "fames"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He was involved in the training of _____ in lunar observations.",
+   "options": {
+    "a": "astronomy",
+    "b": "astrology",
+    "c": "astronaut",
+    "d": "astronauts"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He played a key _____ in the Apollo 11 Moon landing mission.",
+   "options": {
+    "a": "roar",
+    "b": "role",
+    "c": "roll",
+    "d": "rope"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The skirt is _____ the blouse. So, I can't buy it. (expensive)",
+   "options": {
+    "a": "expensiver than",
+    "b": "most expensive than",
+    "c": "expensive than",
+    "d": "more expensive than"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The weather this summer is _____ last year. (bad)",
+   "options": {
+    "a": "the worst than",
+    "b": "more bad than",
+    "c": "badder than",
+    "d": "worse than"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "My house is _____ hers. (large)",
+   "options": {
+    "a": "larger than",
+    "b": "large than",
+    "c": "more large than",
+    "d": "largest than"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Ahmed is _____ boy in the class. (smart)",
+   "options": {
+    "a": "more smart",
+    "b": "the smartest",
+    "c": "smarter than",
+    "d": "the most smart"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "My friend got _____ score on the competition. (bad)",
+   "options": {
+    "a": "most bad",
+    "b": "the worse",
+    "c": "the baddest",
+    "d": "the worst"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Football is _____ sport in Egypt. (popular)",
+   "options": {
+    "a": "more popular",
+    "b": "most popularer",
+    "c": "the most popular",
+    "d": "the popularest"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "This puzzle is _____ the one we solved yesterday. (difficult)",
+   "options": {
+    "a": "the more difficult",
+    "b": "most difficult",
+    "c": "difficulter than",
+    "d": "more difficult than"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The weather today is _____ it was yesterday. (nice)",
+   "options": {
+    "a": "the nicer",
+    "b": "more nice than",
+    "c": "nicer than",
+    "d": "nicest than"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Cairo is one of _____ cities in Egypt. (busy)",
+   "options": {
+    "a": "busier",
+    "b": "the most busy",
+    "c": "the busiest",
+    "d": "the busier"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Malak is _____ Rodyna at basketball. (good)",
+   "options": {
+    "a": "better than",
+    "b": "more good than",
+    "c": "best than",
+    "d": "gooder than"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "If you look over _____, you will see my new car.",
+   "options": {
+    "a": "they're",
+    "b": "their",
+    "c": "there",
+    "d": "three"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Mona and Ahmed brought _____ cat to the park.",
+   "options": {
+    "a": "their",
+    "b": "there",
+    "c": "they're",
+    "d": "them"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "The children should clean _____ room.",
+   "options": {
+    "a": "their",
+    "b": "them",
+    "c": "they're",
+    "d": "there"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "_____ coming to the party today.",
+   "options": {
+    "a": "There",
+    "b": "Them",
+    "c": "They're",
+    "d": "Their"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "_____ are a lot of families at the celebration.",
+   "options": {
+    "a": "There",
+    "b": "Them",
+    "c": "They're",
+    "d": "Their"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "_____ will be a brighter future for those with special abilities.",
+   "options": {
+    "a": "These",
+    "b": "They're",
+    "c": "There",
+    "d": "Their"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "President Al-Sisi was very responsive to _____ needs.",
+   "options": {
+    "a": "they're",
+    "b": "their",
+    "c": "there",
+    "d": "them"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I am _____ of him. He is very active and clever.",
+   "options": {
+    "a": "pride",
+    "b": "prouds",
+    "c": "proudly",
+    "d": "proud"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He is a _____ artist who makes beautiful objects.",
+   "options": {
+    "a": "talenting",
+    "b": "talents",
+    "c": "talent",
+    "d": "talented"
+   },
+   "answer": "d"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Taha Hussein was a great Egyptian _____.",
+   "options": {
+    "a": "written",
+    "b": "write",
+    "c": "writer",
+    "d": "wrote"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He tries his best in every _____.",
+   "options": {
+    "a": "competition",
+    "b": "champion",
+    "c": "machine",
+    "d": "ranked"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He has been _____ as one of the best players.",
+   "options": {
+    "a": "ranked",
+    "b": "rank",
+    "c": "ranks",
+    "d": "ranking"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "He is an _____ person. He never lies.",
+   "options": {
+    "a": "honestly",
+    "b": "honestness",
+    "c": "honest",
+    "d": "honesty"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "We should learn from our parents' _____ in life.",
+   "options": {
+    "a": "experienced",
+    "b": "experiences",
+    "c": "experiment",
+    "d": "experiencing"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Soldiers are _____ to their country.",
+   "options": {
+    "a": "loyal",
+    "b": "loyally",
+    "c": "loyals",
+    "d": "loyalty"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "I like his _____ ideas. All of them are new.",
+   "options": {
+    "a": "creatively",
+    "b": "creative",
+    "c": "create",
+    "d": "creativity"
+   },
+   "answer": "b"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "You can ask Aly for help. He is a _____ person.",
+   "options": {
+    "a": "dependable",
+    "b": "depend",
+    "c": "dependence",
+    "d": "dependably"
+   },
+   "answer": "a"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "Mom makes me delicious _____ for breakfast.",
+   "options": {
+    "a": "sandwichies",
+    "b": "sandwich",
+    "c": "sandwiches",
+    "d": "sandwichs"
+   },
+   "answer": "c"
+  },
+  {
+   "type": "mcq",
+   "unit": 3,
+   "lesson": 0,
+   "src": "conv",
+   "q": "We went on a trip to Alexandria last _____.",
+   "options": {
+    "a": "Wednsday",
+    "b": "Wendsday",
+    "c": "Wednesday",
+    "d": "Wensday"
+   },
+   "answer": "c"
+  }
+ ],
+ "vocab": [
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Apologize / Apology",
+   "definition": "To say sorry when you do something wrong.",
+   "arabic": "يعتذر / اعتذار"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Book",
+   "definition": "To save a seat, a ticket, a hotel room before you go.",
+   "arabic": "يحجز"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Cord",
+   "definition": "A thick string or wire used to tie things or connect electricity.",
+   "arabic": "سلك"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Destination",
+   "definition": "The place where you are travelling to.",
+   "arabic": "وجهة"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Dial",
+   "definition": "To press numbers on a phone to call someone.",
+   "arabic": "يطلب رقمًا"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Disguise",
+   "definition": "To change how you look so people do not know who you are.",
+   "arabic": "تنكّر"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Excited",
+   "definition": "Feeling very happy.",
+   "arabic": "متحمس"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Family owned",
+   "definition": "A business run by a family, like a family shop.",
+   "arabic": "مملوك لعائلة"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Figure out",
+   "definition": "To think about something and find the answer.",
+   "arabic": "يكتشف"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Furniture",
+   "definition": "Things in the room like chairs, tables and beds.",
+   "arabic": "أثاث"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Guess",
+   "definition": "To give an answer when you are not 100% sure.",
+   "arabic": "يخمّن"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Immediately",
+   "definition": "Right now, without waiting.",
+   "arabic": "فورًا"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Luxury",
+   "definition": "Something very comfortable, beautiful, and expensive.",
+   "arabic": "رفاهية"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Memorable",
+   "definition": "So special that you will remember it for a long time.",
+   "arabic": "جدير بالتذكّر"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Newlyweds",
+   "definition": "A couple who just got married recently.",
+   "arabic": "حديثو الزواج"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Old fashioned",
+   "definition": "Not modern; in a style from a long time ago.",
+   "arabic": "قديم الطراز"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Packages",
+   "definition": "Boxes sent by mail, or travel deals that include hotel and tickets together.",
+   "arabic": "طرود / باقات"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Pilgrimage",
+   "definition": "A special journey to a holy or a religious place.",
+   "arabic": "رحلة حج"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Replaced",
+   "definition": "Put a new thing in a place of an old thing.",
+   "arabic": "استبدل"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Travel agent",
+   "definition": "A person whose job is to help you plan your trips.",
+   "arabic": "وكيل سفر"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Torch",
+   "definition": "A small light you carry in your hand; a flashlight.",
+   "arabic": "كشّاف"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Unforgettable",
+   "definition": "Amazing or special, so you can never forget it.",
+   "arabic": "لا يُنسى"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Wrangling",
+   "definition": "Taking care of or controlling animals, or a loud argument.",
+   "arabic": "رعاية الماشية / جدال"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "ESL",
+   "definition": "English as a Second Language",
+   "arabic": "الإنجليزية كلغة ثانية"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "EFL",
+   "definition": "English as a Foreign Language",
+   "arabic": "الإنجليزية كلغة أجنبية"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "IT",
+   "definition": "Information Technology",
+   "arabic": "تكنولوجيا المعلومات"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "ICT",
+   "definition": "Information and Communication Technology",
+   "arabic": "تكنولوجيا المعلومات والاتصالات"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Prim",
+   "definition": "Primary",
+   "arabic": "ابتدائي"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "Lab",
+   "definition": "Laboratory",
+   "arabic": "معمل"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "PE",
+   "definition": "Physical Education",
+   "arabic": "التربية الرياضية"
+  },
+  {
+   "unit": 1,
+   "section": "Unit 1 - Now and then",
+   "word": "KG",
+   "definition": "Kindergarten",
+   "arabic": "رياض الأطفال"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Agency",
+   "definition": "A business or group that provides a specific service for people.",
+   "arabic": "وكالة"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Alternatives",
+   "definition": "Other choices or options that you can pick from.",
+   "arabic": "بدائل"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Bravery",
+   "definition": "Being brave and showing courage when things are difficult.",
+   "arabic": "شجاعة"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Constellation",
+   "definition": "A group of stars that forms a shape or picture in the sky.",
+   "arabic": "كوكبة"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Depend on",
+   "definition": "To need or rely on someone or something for help.",
+   "arabic": "يعتمد على"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Detectives",
+   "definition": "People whose job is to solve crimes and find clues.",
+   "arabic": "محققون"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Determination",
+   "definition": "Not giving up, even when something is very hard to do.",
+   "arabic": "عزيمة"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Exactly",
+   "definition": "Completely correct, accurate, or in the perfect way.",
+   "arabic": "بالضبط"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Explorations",
+   "definition": "Trips or journeys to learn about new and unknown places.",
+   "arabic": "استكشافات"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Galaxy",
+   "definition": "A giant group of millions of stars, gas, and dust in space.",
+   "arabic": "مجرّة"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Gravity",
+   "definition": "The natural force that pulls objects down towards Earth.",
+   "arabic": "الجاذبية"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Kidnap",
+   "definition": "To take someone away by force and against their will.",
+   "arabic": "يخطف"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Mystery",
+   "definition": "Something strange or secret that is difficult to understand.",
+   "arabic": "لغز"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Outputs",
+   "definition": "The final results, products, or information that is produced.",
+   "arabic": "مخرجات"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Photogenic",
+   "definition": "Looking very nice and attractive in photographs.",
+   "arabic": "جذّاب في الصور"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Requirements",
+   "definition": "Things that are needed, necessary or expected.",
+   "arabic": "متطلبات"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Scorpion",
+   "definition": "A small creature with a sting on its tail that lives in hot places.",
+   "arabic": "عقرب"
+  },
+  {
+   "unit": 2,
+   "section": "Unit 2 - Future job",
+   "word": "Social media influencer",
+   "definition": "A popular person online who changes how other people think or act.",
+   "arabic": "مؤثر على الإنترنت"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Competition",
+   "definition": "An event or contest when people try to win.",
+   "arabic": "مسابقة"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Constitution",
+   "definition": "The basic laws of a country.",
+   "arabic": "الدستور"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Champion",
+   "definition": "A person who wins a contest or game.",
+   "arabic": "بطل"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Creative",
+   "definition": "Having good and original ideas.",
+   "arabic": "مبدع"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Dependable",
+   "definition": "Able to be trusted; reliable.",
+   "arabic": "يُعتمد عليه"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Differently-abled",
+   "definition": "Having a disability.",
+   "arabic": "من ذوي الهمم"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Documentary",
+   "definition": "A movie or T.V show about real facts.",
+   "arabic": "فيلم وثائقي"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Experiences",
+   "definition": "Things that you have done or lived through.",
+   "arabic": "خبرات"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Honest",
+   "definition": "Always telling the truth.",
+   "arabic": "صادق"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Loyal",
+   "definition": "Always supporting your friends or country.",
+   "arabic": "وفيّ"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Obstacle",
+   "definition": "Something that blocks your way or makes things hard.",
+   "arabic": "عقبة"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Outstanding",
+   "definition": "Excellent or extremely good.",
+   "arabic": "متميّز"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Overcome",
+   "definition": "To defeat or control a problem.",
+   "arabic": "يتغلّب على"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Pioneer",
+   "definition": "The first person to do or build something new.",
+   "arabic": "رائد"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Professional",
+   "definition": "Doing a job for money, or doing it very well.",
+   "arabic": "محترف"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Prominent",
+   "definition": "Important and well known.",
+   "arabic": "بارز"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Transplantation",
+   "definition": "Moving an organ from one body to another.",
+   "arabic": "زراعة الأعضاء"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Particles",
+   "definition": "Very small pieces of something.",
+   "arabic": "جسيمات"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Ranked",
+   "definition": "Given a position or grade in a list.",
+   "arabic": "مُصنَّف"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "Reputation",
+   "definition": "What people think or say about someone.",
+   "arabic": "سمعة"
+  },
+  {
+   "unit": 3,
+   "section": "Unit 3 - Famous character",
+   "word": "World record",
+   "definition": "The best achievement in the world.",
+   "arabic": "رقم قياسي عالمي"
+  }
+ ]
+}
